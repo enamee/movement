@@ -1,0 +1,23 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Godot
+.import/
+.export/
+.cache/
+*.tmp
+*.log
+*.import
+
+# OS
+.DS_Store
+Thumbs.db
+*~
+
+# Linux
+.nfs*
+
+# IDEs/editors
+.vscode/
+.idea/
